@@ -104,6 +104,6 @@ Focused on taking AI and LLM systems to production end-to-end — from **fine-tu
 ### GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=philipesantos136&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=philipesantos136&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages"/>
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=philipesantos136&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats"/>
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=philipesantos136&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages"/>
 </div>
